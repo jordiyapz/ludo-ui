@@ -10,10 +10,13 @@ const palette = {
 export const getCssColor = (color?: UPegColor) => {
   switch (color) {
     case "blue":
+      return "bg-blue-500";
     case "orange":
+      return "bg-orange-500";
     case "green":
+      return "bg-green-500";
     case "yellow":
-      return `bg-${color}-500`;
+      return "bg-yellow-500";
     default:
       return null;
   }

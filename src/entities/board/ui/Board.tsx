@@ -1,8 +1,10 @@
+import { Peg } from "@/entities/peg/@x/board";
 import Cell from "./Cell";
-import Peg from "./Peg";
 import PegStation from "./PegStation";
 
-function Board() {
+type Props = {};
+
+function Board({}: Props) {
   return (
     <div className="flex flex-col relative">
       <div className="flex flex-row">
@@ -28,7 +30,7 @@ function Board() {
               <Cell key={i} color={i == 1 ? "orange" : undefined} />
             ))}
         </div>
-        <PegStation color="orange"/>
+        <PegStation color="orange" />
       </div>
       <div className="flex flex-row">
         <div>
@@ -107,9 +109,9 @@ function Board() {
               <Cell key={i} />
             ))}
         </div>
-        <PegStation color="green"/>
+        <PegStation color="green" />
       </div>
-      <Peg />
+      <Peg color="blue" x={32*2} y={32 * 6} />
     </div>
   );
 }
